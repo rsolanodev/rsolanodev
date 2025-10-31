@@ -3,7 +3,7 @@
 
 - 🔭 I'm currently working on Mercadona Tech
 - 👨🏽‍💻 I'm Software Engineer
-- 🌱 5 years of work experience
+- 🌱 6 years of work experience
 - 🏄🏽‍♂️ I like to write code but also enjoy life
 - ❤️‍🔥 I do everything with passion
 - 🐍 I like the green of Django and Vue

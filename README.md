@@ -6,4 +6,5 @@
 - 🌱 6 years of work experience
 - 🏄🏽‍♂️ I like to write code but also enjoy life
 - ❤️‍🔥 I do everything with passion
-- 🐍 I like the green of Django and Vue
+- 🐍 I enjoy programming with Python
+- 🤖 I try to keep up with the advances in AI
